@@ -1,0 +1,7 @@
+1 - Programa que escreve "olá, mundo JS!"
+
+[] Saída de dados
+[] Entrada de dados
+    - Terminal
+    - Ler arquivo
+[] Variáveis    

@@ -1,0 +1,45 @@
+Para entender melhor Funçoes:
+https://blog.matheuscastiglioni.com.br/definindo-funcoes-em-javascript/
+
+
+
+
+Resumo de Manipulação de arrays
+
+toString() converte um array em uma string separada por vírgulas.
+
+join() combina todos os elementos do array em uma string.
+
+concat() combina dois arrays ou adiciona mais itens em um array e retorna um novo array.
+
+push() adiciona itens ao final de um array e altera o array original.
+
+pop() remove o último item de um array e o retorna
+
+shift() remove o primeiro item de um array e o retorna
+
+unshift() adiciona itens ao início de um array e altera o array original.
+
+splice() altera um array adicionando, removendo e inserindo elementos.
+
+slice() copia uma parte dada de um array e retorna a parte copiada como um novo array. Não altera o array original.
+
+split() divide uma string em substrings e as retorna como um array.
+
+indexOf() procura por um item em um array e retorna o índice onde o item foi encontrado. Do contrário, retorna -1
+
+lastIndexOf() procura por um item da direita para a esquerda e retorna o último índice onde o item foi encontrado.
+
+filter() cria um array se os itens do array passarem por um teste condicional.
+
+map() cria um array manipulando os valores do array.
+
+reduce() calcula um único valor com base em um array.
+
+forEach() itera por um array, aplicando uma função em todos os itens desse array
+
+every() verifica se todos os itens em um array passam em um teste condicional específico e retorna true se passarem, ou false se não passarem.
+
+some() verifica se um ou alguns dos itens em um array passam em um teste condicional específico e retorna true se passar(em), ou false se não passar(em).
+
+includes() verifica se um array contém um item determinado.
